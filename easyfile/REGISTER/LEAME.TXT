@@ -1,0 +1,206 @@
+┌─────┐ ┌──────┐ ┌─────┐ ┌─┐ ┌─┐                  ┌─────┐ ┌───┐ ┌─┐    ┌─────┐
+│ ┌───┘ │ ┌──┐ │ │ ┌───┘ │ │ │ │                  │ ┌───┘ └┐ ┌┘ │ │    │ ┌───┘
+│ └─┐   │ └──┘ │ │ └───┐ │ └─┘ │      ┌─────┐     │ └─┐    │ │  │ │    │ └─┐
+│ ┌─┘   │ ┌──┐ │ └───┐ │ └─┐ ┌─┘      └─────┘     │ ┌─┘    │ │  │ │    │ ┌─┘
+│ └───┐ │ │  │ │ ┌───┘ │   │ │                    │ │     ┌┘ └┐ │ └──┐ │ └───┐
+└─────┘ └─┘  └─┘ └─────┘   └─┘                    └─┘     └───┘ └────┘ └─────┘
+╒╤══════════════════════════════════════════════════════════════════════════╤╕
+│█       εasy ∙ ƒile v1.2 por MNB Sistemas - Mariano Nicolás Birnios        █│
+╘╧══════════════════════════════════════════════════════════════════════════╧╛
+┌─────┐
+│ 1 ┌─┴────────────────────────────┐                       Versión registrada
+└───┤ Indice temático de Leame.Txt │
+    └──────────────────────────────┘
+┬
+│ Página     Tema
+└──────────────────────────────────────────────┐
+    1        Este índice!                      ┴
+    2        El paquete Easy ∙ File v1.2
+    3        Instalación y Ejecución
+    4        Requerimientos
+    5        Problemas y Soluciones
+    6        Notas ...
+    8        Otros programas útiles
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 2 ┌─┴───────────────────────────┐
+└───┤ El paquete Easy ∙ File v1.2 │
+    └─────────────────────────────┘
+
+Easy ∙ File v1.2 está compuesto de los siguientes archivos:
+
+    entorno.exe        Son los componentes principales de EF.
+    ef_ver.exe         El visualizador de archivos.
+    ef_calc.exe        La calculadora.
+    ef_chk.exe         El chequeador de integridad.
+
+    ef.exe             El cargador del programa.
+
+    instalar.bat       El simple instalador.
+
+    leame.txt          Este archivo de texto.
+
+¡ ATENCION !: Esta es la versión Registrada de Easy ∙ File v1.2. Esto signi_                                                                    
+fica que usted debió pagar por  esto 10 pesos al autor. El uso  de esta ver_
+sión sin la correspondiente licencia es ilegal.
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 3 ┌─┴───────────────────────┐
+└───┤ Instalación y Ejecución │
+    └─────────────────────────┘
+
+El programa no requiere instalación y puede ser usado desde  disquette. Pero
+si desea instalarlo en su disco rígido, puede  copiarlo  manualmente:
+
+ ∙ Desde el directorio donde se encuentra EF tipee:
+   Copy *.* [Ruta donde copiar]
+
+   Ej: Copy *.* C:\EASYFILE
+ 
+Para ir al directorio con los archivos ya instalados, tipee (Siguiendo el e_
+jemplo anterior:
+
+   CD C:\EASYFILE
+
+Para ejecutar a EasyFile, deberá tipear "EF", en el  directorio donde se en_
+cuentran los archivos del programa.
+Una opción útil para tener en cuenta es agregar en directorio de EasyFile al
+del comando "PATH" en el archivo AUTOEXEC.BAT de su directorio raíz. De esta
+manera podrá cargar a EasyFile desde cualquier punto donde se encuentre.
+
+Ejemplo:
+
+    "PATH C:\DOS;"  ya existía de antes, con el ejemplo anterior quedaría:
+    
+    "PATH C:\DOS;C:\EF;"
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 4 ┌─┴──────────────┐
+└───┤ Requerimientos │
+    └────────────────┘
+
+No se requiere de una configuración muy alta para EF, más bien diría que co_
+rre en todos los tipos de PCs con los siguientes recursos:
+
+  ∙ PC o compatible con DOS instalado
+  ∙ Cualquier Monitor con Modo de 80x25
+  ∙ 350 KBytes de espacio en disco
+  ∙ Disco rígido recomendado
+  ∙ 450 KBytes de Memoria Convencional libres (Puede funcionar con menos me_
+    moria pero tiende a trabarse.
+
+De todas maneras no se asegura su funcionamiento o no, en otro tipo de PCs.
+El Easy ∙ File fue desarrollado y probado en:
+
+   ∙ PC 486 DX
+   ∙ Monitor VGA
+   ∙ Mucho espacio libre en disco
+   ∙ Disco rígido
+   ∙ Más de 500 KBytes de memoria convencional libre
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 5 ┌─┴──────────────────────┐
+└───┤ Problemas y soluciones │
+    └────────────────────────┘
+
+   ∙ Al instalarlo me dice que no hay espacio en el disco de destino.
+     Asegurese de que lo está instalando en un disco con  suficiente espacio
+     para almacenar EF. Si el  problema sigue, verifique  con un chequeador,
+     (Por ejemplo  ChkDsk), que  no haya Sectores en mal estado, u otro tipo
+     de problemas.
+   
+   ∙ Cuando quiero cargar en EF, me dice que no hay memoria.
+     Sáque los  programas  residentes y drivers  que no va a usar. Para esto
+     reinicie la computadora (Reset) y pulse F8 cuando suene el bip. Ahí se_
+     leccione que cargar y que no.
+
+   ∙ Al entrar a EF aparece un cuadrito  que me dice  que hay un error en la
+     integridad de ENTORNO.EXE.
+     Si usted no modificó nada de ese  archivo, es muy probable que un virus
+     lo haya infectado. Use su anti-virus y límpielo.
+
+   ∙ Una vez dentro de EF, cuando quiero usar la calculadora o el visualiza_
+     dor, no pasa nada.     
+     Es un problema de falta de  memoria, siga los pasos del segundo proble_
+     ma explicado.
+
+   ∙ Cuando intento correr un programa desde EF, no puedo, pero si no  estoy
+     con EF, anda perfectamente.
+     Cuando se corren programas externos (Ya sea desde la línea de  comandos
+     o pulsando [ENTER] sobre un ejecutable), una  pequeña porción del pro_
+     grama EF queda cargado en memoria, ocupando espacio (7 KB).
+     Necesitara un poco más de memoria libre para  poder correr ese programa
+     desde EasyFile. Para esto  siga los pasos del problema 2, detallado más
+     arriba.
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 6 ┌─┴─────────┐
+└───┤ Notas ... │
+    └───────────┘
+
+Como verá, EasyFile es un  programa simple, pero eficaz. Eso se debe al gran
+esfuerzo, empeño y amor  con que se hizo. Por eso, realmente  espero que les
+guste mi obra, y que la apoyen, no  por el programa que es, más  bien por su  
+origen Argentino.
+
+Si nosotros queremos, podemos. Así  que  acá está  mi granito  de arena para
+contribuir al Soƒtware nacional. Desde ya muchas gracias !!
+
+                                                El Autor.  16/11/96
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 8 ┌─┴──────────────────────┐
+└───┤ Otros programas útiles │
+    └────────────────────────┘
+
+Lista de programas de MNB Sistemas:
+(Mariano Nicolás Birnios)
+
+   ∙ Master Black Jack         -- Juego de Balck Jack 21
+   ∙ 14 Pit Stop Tragamonedas  -- Tragamonedas
+   ∙ Memo Plus Eagle Test      -- Juego para la memoria
+   ∙ Agindex                   -- Agenda Personal
+   ∙ Alquileres MNB            -- Administrador de alquileres
+   ∙ Alquindex DeLuxe          -- Administrador de alquileres (Muy superior)
+   ∙ FaSil Battle              -- Batalla naval
+   ∙ Ord - Unit                -- Ordenador de Fuentes para Pascal
+   ∙ EASY ∙ FILE !!            -- Este administrador de archivos
+
+
+Lista de programas de Bal - Mar Software:     
+(Mariano Nicolás Birnios & Baltazar Benito Birnios)
+
+   ∙ Generala                  -- Típico juego de generala
+   ∙ Dynamic Help              -- Ayuda muy buena para DOS
+
+
+Lista de programas de BBB Soft:
+(Baltazar Benito Birnios)
+
+   ∙ Easy∙Help                 -- Ayuda comandos del DOS para principiantes
+   ∙ View Prog                 -- Enseña a usar los programas famosos
+   ∙ Almanaque                 -- Muestra el almanaque del año indicado
+   ∙ PC-Prode                  -- Pronósticos deportivos en la PC
+   ∙ Atomo                     -- Enseña lo básico de química
+   ∙ Ahorcado                  -- El juego tradicional
+   ∙ SysNum                    -- Convierte números a otras bases
+   ∙ Filter                    -- Listado de directorios con extensiones
+   ∙ First Aid                 -- Manual de primeros auxilios
+   ∙ Screen                    -- Utilidades para el monitor
+   ∙ Caruchas                  -- Ideal para los que hablan por modem
+   ∙ Passwords                 -- Genera contraseñas al azar
+
+
+                           --- FIN LEAME.TXT ---

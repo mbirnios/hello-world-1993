@@ -1,0 +1,250 @@
+┌─────┐ ┌──────┐ ┌─────┐ ┌─┐ ┌─┐                  ┌─────┐ ┌───┐ ┌─┐    ┌─────┐
+│ ┌───┘ │ ┌──┐ │ │ ┌───┘ │ │ │ │                  │ ┌───┘ └┐ ┌┘ │ │    │ ┌───┘
+│ └─┐   │ └──┘ │ │ └───┐ │ └─┘ │      ┌─────┐     │ └─┐    │ │  │ │    │ └─┐
+│ ┌─┘   │ ┌──┐ │ └───┐ │ └─┐ ┌─┘      └─────┘     │ ┌─┘    │ │  │ │    │ ┌─┘
+│ └───┐ │ │  │ │ ┌───┘ │   │ │                    │ │     ┌┘ └┐ │ └──┐ │ └───┐
+└─────┘ └─┘  └─┘ └─────┘   └─┘                    └─┘     └───┘ └────┘ └─────┘
+╒╤══════════════════════════════════════════════════════════════════════════╤╕
+│█       εasy ∙ ƒile v1.2 por MNB Sistemas - Mariano Nicolás Birnios        █│
+╘╧══════════════════════════════════════════════════════════════════════════╧╛
+┌─────┐
+│ 1 ┌─┴────────────────────────────┐
+└───┤ Indice temático de Leame.Txt │
+    └──────────────────────────────┘
+┬
+│ Página     Tema
+└──────────────────────────────────────────────┐
+    1        Este índice!                      ┴
+    2        El paquete Easy ∙ File v1.2
+    3        Instalación y Ejecución
+    4        Requerimientos
+    5        Registración a EF
+    6        Problemas y Soluciones
+    7        Notas ...
+    8        Otros programas útiles
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 2 ┌─┴───────────────────────────┐
+└───┤ El paquete Easy ∙ File v1.2 │
+    └─────────────────────────────┘
+
+Easy ∙ File v1.2 está compuesto de los siguientes archivos:
+
+    entorno.exe        Son los componentes principales de EF.
+    ef_ver.exe         El visualizador de archivos.
+    ef_calc.exe        La calculadora.
+    ef_chk.exe         El chequeador de integridad.
+
+    ef.exe             El cargador del programa.
+
+    instalar.bat       El simple instalador.
+
+    registro.txt       Formulario para registrarse.
+    leame.txt          Este archivo de texto.
+
+Cabe aclarar que el programa debe distribuirse en forma gratuita y que deben
+estar presentes todos los componentes de EasyFile. No está permitida la dis_
+tribución de alguno de sus componentes de forma separada.
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 3 ┌─┴───────────────────────┐
+└───┤ Instalación y Ejecución │
+    └─────────────────────────┘
+
+El programa no requiere instalación y puede ser usado desde  disquette. Pero
+si desea instalarlo en su disco rígido, puede  copiarlo  manualmente:
+
+ ∙ Desde el directorio donde se encuentra EF tipee:
+   Copy *.* [Ruta donde Copiar]
+
+   Ej: Copy *.* C:\EASYFILE
+ 
+Para ir a el directorio donde se instaló, tipee (Siguiendo el  ejemplo ante_
+rior): 
+    
+    CD C:\EASYFILE
+
+Para ejecutar a EasyFile, deberá tipear "EF", en el  directorio donde se en_
+cuentran los archivos del programa ya copiado.
+Una opción útil para tener en cuenta es agregar en directorio de EasyFile al
+del comando "PATH" en el archivo AUTOEXEC.BAT de su directorio raíz. De esta
+manera podrá cargar a EasyFile desde cualquier punto donde se encuentre.
+
+Ejemplo:
+
+    "PATH C:\DOS;"  ya existía de antes, con el ejemplo anterior quedaría:
+    
+    "PATH C:\DOS;C:\EF;"
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 4 ┌─┴──────────────┐
+└───┤ Requerimientos │
+    └────────────────┘
+
+No se requiere de una configuración muy alta para EF, más bien diría que co_
+rre en todos los tipos de PCs con los siguientes recursos:
+
+  ∙ PC o compatible con DOS instalado
+  ∙ Cualquier Monitor con Modo de 80x25
+  ∙ 350 KBytes de espacio en disco
+  ∙ Disco rígido recomendado
+  ∙ 450 KBytes de Memoria Convencional libres (Puede funcionar con menos me_
+    moria pero tiende a trabarse.
+
+De todas maneras no se asegura su funcionamiento o no, en otro tipo de PCs.
+El Easy ∙ File fue desarrollado y probado en:
+
+   ∙ PC 486 DX
+   ∙ Monitor VGA
+   ∙ Mucho espacio libre en disco
+   ∙ Disco rígido
+   ∙ Más de 500 KBytes de memoria convencional libre
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 5 ┌─┴────────────┐
+└───┤ Registración │
+    └──────────────┘
+
+Easy ∙ File v1.2 es Shareware. Este es un concepto que  quiere decir Compar_
+tir. Mi programa llega a uds en forma gratuita (O con un  precio muy  bajo),
+para que lo prueben y usen.
+
+Se supone que si les gusto, y desean guardarlo, deben pagar una registración
+al mismo. No se asuste, EF no es caro. Hasta puede ser muy barato. El precio
+de la registración es de 10 pesos.
+
+Ahora bien, usted dirá:
+
+   ∙ Y para que me debo registrar ?
+   ∙ Que ventajas obtengo ?
+
+Cuando se registre se le enviará un disquette (En el formato que usted espe_
+cifíque) con la versión original del programa, pero además:
+
+  ∙ Actualizaciones de versión por un precio módico.
+  ∙ Obviamente no aparecerá el cartelito de la entrada.
+  ∙ Estará contribuyendo al desarrollo del Software en Argentina.
+  ∙ Se le enviará el programa en un disquette (3½ o 5¼), que podrá 
+    utilizar de resguardo.
+  ∙ Tendrá soporte telefónico ante cualquier problema
+    conmigo.
+
+De todas maneras si no desea registrarse puede usar EF, (Versión Shareware),
+pero claro que todo tipo de aporte será bienvenido, ya sea de 1 peso, o con_
+tribuciones al desarrollo del programa (Críticas y Sugerencias).
+
+Para registrarse imprima (o copie a mano) el  archivo registro.txt y envíelo
+a la siguiente dirección, con los 10 pesos adjuntos:
+
+    Mariano Nicolás Birnios
+    San juan 2190
+    Capital Federal (1232)
+    República Argentina
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 6 ┌─┴──────────────────────┐
+└───┤ Problemas y soluciones │
+    └────────────────────────┘
+
+   ∙ Al instalarlo me dice que no hay espacio en el disco de destino.
+     Asegúrese de que lo está instalando en un disco con  suficiente espacio
+     para almacenar EF. Si el  problema sigue, verifique  con un chequeador,
+     (Por ejemplo  ChkDsk), que  no haya Sectores en mal estado, u otro tipo
+     de problemas.
+   
+   ∙ Cuando quiero cargar en EF, me dice que no hay memoria.
+     Sáque los  programas  residentes y drivers  que no va a usar. Para esto
+     reinicie la computadora (Reset) y pulse F8 cuando suene el bip. Ahi se_
+     leccione que cargar y que no.
+
+   ∙ Al entrar a EF aparece un cuadrito  que me dice  que hay un error en la
+     integridad de ENTORNO.EXE.
+     Si usted no modificó nada de ese  archivo, es muy probable que un virus
+     lo haya infectado. Use su anti-virus y límpielo.
+
+   ∙ Una vez dentro de EF, cuando quiero usar la calculadora o el visualiza_
+     dor, no pasa nada.     
+     Es un problema de falta de  memoria, siga los pasos del segundo proble_
+     ma explicado.
+
+   ∙ Cuando intento correr un programa desde EF, no puedo, pero si no  estoy
+     con EF, anda perfectamente.
+     Cuando se corren programas externos (Ya sea desde la línea de  comandos
+     o pulsando [ENTER] sobre un ejecutable), una  pequeña porción del pro_
+     grama EF queda cargado en memoria, ocupando espacio (7 KB).
+     Necesitara un poco más de memoria libre para  poder correr ese programa
+     desde EasyFile. Para esto  siga los pasos del problema 2, detallado más
+     arriba.
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 7 ┌─┴─────────┐
+└───┤ Notas ... │
+    └───────────┘
+
+Como verá, EasyFile es un  programa simple, pero eficaz. Eso se debe al gran
+esfuerzo, empeño y amor  con que se hizo. Por eso, realmente  espero que les
+guste mi obra, y que la apoyen, no  por el programa que es, más  bien por su  
+origen Argentino.
+
+Si nosotros queremos, podemos. Así  que  acá está  mi granito  de arena para
+contribuir al Soƒtware nacional. Desde ya muchas gracias !!
+
+                                                El Autor.  16/11/96
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+┌─────┐
+│ 8 ┌─┴──────────────────────┐
+└───┤ Otros programas útiles │
+    └────────────────────────┘
+
+Lista de programas de MNB Sistemas:
+(Mariano Nicolás Birnios)
+
+   ∙ Master Black Jack         -- Juego de Balck Jack 21
+   ∙ 14 Pit Stop Tragamonedas  -- Tragamonedas
+   ∙ Memo Plus Eagle Test      -- Juego para la memoria
+   ∙ Agindex                   -- Agenda Personal
+   ∙ Alquileres MNB            -- Administrador de alquileres
+   ∙ Alquindex DeLuxe          -- Administrador de alquileres (Muy superior)
+   ∙ FaSil Battle              -- Batalla naval
+   ∙ Ord - Unit                -- Ordenador de Fuentes para Pascal
+   ∙ EASY ∙ FILE !!            -- Este administrador de archivos
+
+
+Lista de programas de Bal - Mar Software:     
+(Mariano Nicolás Birnios & Baltazar Benito Birnios)
+
+   ∙ Generala                  -- Típico juego de generala
+   ∙ Dynamic Help              -- Ayuda muy buena para DOS
+
+
+Lista de programas de BBB Soft:
+(Baltazar Benito Birnios)
+
+   ∙ Easy∙Help                 -- Ayuda comandos del DOS para principiantes
+   ∙ View Prog                 -- Enseña a usar los programas famosos
+   ∙ Almanaque                 -- Muestra el almanaque del año indicado
+   ∙ PC-Prode                  -- Pronósticos deportivos en la PC
+   ∙ Atomo                     -- Enseña lo básico de química
+   ∙ Ahorcado                  -- El juego tradicional
+   ∙ SysNum                    -- Convierte números a otras bases
+   ∙ Filter                    -- Listado de directorios con extensiones
+   ∙ First Aid                 -- Manual de primeros auxilios
+   ∙ Screen                    -- Utilidades para el monitor
+   ∙ Caruchas                  -- Ideal para los que hablan por modem
+   ∙ Passwords                 -- Genera contraseñas al azar
+
+
+                           --- FIN LEAME.TXT ---

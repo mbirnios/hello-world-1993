@@ -1,0 +1,182 @@
+·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·
+═════════════════════ Æ L Q U I ∩ D ε X   D ε L U X ε ═════════════════════════
+·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·
+Version 1.0
+
+
+	 Temario 
+	
+	- Introducción
+	- Instalación
+	- Como correr el programa luego
+	- Acerca de la ayuda
+	- Requerimientos básicos
+	- Posibles Problemas y Soluciones 
+	- Fin de archivo
+
+
+===============================================================================
+1  Introducción
+===============================================================================
+
+	Sí, Alquindex DeLuxe ya está entre sus manos.
+	Me llamo Mariano Nicolás Birnios, y cuando  me propuse  hacer
+	este Software, también me prometí poner todo mi empeño en él.
+	Espero que le guste, y que le sea útil en su trabajo.
+	Una cosa que quiero destacar, es que este programa  fué hecho
+	íntegramente por mí, pero por sobre todas las cosas, fué cre_
+	ado en ARGENTINA. En  este país, lamentablemente no  hay gran
+	desarrollo de Soft, sino que la mayoría de cosas son  extran_
+	jeras, por eso, quiero aportar mi granito  de arena  a que se
+	empiece a desarrolar buen  Software, que pueda  competir  con
+	los de afuera, y saludar y felicitar a los  programadores que
+	lograron buenos resultados, y a los que lo intentan como yo.
+	
+	Agradezo la  colaboración de mi  papá, Jorge Nicolás Birnios,
+	sobre los temas inmobiliarios que yo  desconocía, ya que  sin
+	esas nociones, con 15 años no podría  haber  desarrolado este
+	programa.
+
+	Se lo dedico a toda mi parientes, cercanos y lejanos, y a mis
+	amigos y personas que me quieren en serio.
+
+
+===============================================================================
+2  Instalación
+===============================================================================
+
+
+	Para instalar ADL, ejecute el archivo Instalar.EXE:
+
+	A:\> adl <Y oprimir ENTER>
+
+	Donde A:\> sería la unidad de disco desde la cual se instalará.
+	Una vez dentro se le presentará  el Instalador, y usted  deberá
+	responder según sus necesidades.
+	En cualquier momento puede pedir ayuda, tocando la Tecla <F1>.
+	En el proceso de instalación se usan términos como:
+	directorio, dísco rígido,  disqueteras, etc. Los  conceptos  de
+	dichas palabras se dan por sabidos, pero  de todas  maneras hay
+	una pequeña explicación de cada uno.
+
+	∙ Disco rígido: Es el lugar donde la información es  guardada y
+	  manupulada constantemente. La mayoría de las PC, por no decir
+	  todas, lo tienen.
+	∙ Directorio: La organización del disco rígido es como si fuese
+	  la de un  Archivador. Hay  varios  cajones (Directorios), con
+	  varios ficheros (Archivos), que tienen datos.
+	  Por eso cuando se le pregunta en que directorio quiere insta_
+	  lar ADL, debe poner un nombre adecuado y recordarlo, para po_
+	  der usar el programa después.
+	∙ La disquetera sería más bien la unidad de disco desde la cual
+	  se va a instalar ADL. Por ejemplo A:.
+	  ADL debe ser instalado en su disco  rígido, y el  nombre  del
+	  mismo es C:, o sea que debería responder a la pregunta  ante_
+	  rior, algo tal como:
+
+	         C:\PROGS\ADL
+
+	Luego se preguntan detalles de  configuración. Estos, salvo  el
+	nombre de la inmobiliaria, pueden ser cambiados una vez  insta_
+	do el programa.
+
+
+===============================================================================
+3  Como correr el programa luego
+===============================================================================
+	
+	Vaya al directorio que había especificado en la  instalación, y
+	tipee ADL. Para ir hacia ese directorio, desde el cursor de DOS
+	escriba:
+
+	CD <Directorio escrito durante la instalación>
+	
+	Por Ejemplo:
+	
+	CD C:\ADL
+ 	y luego tipearía adl <y oprimiría ENTER>
+
+	Escribir C:\ADL no hace falta si C: es la unidad corriente.
+	O sea que si ya está posesionado en la unidad de discos C:,
+	podría tipar sólo:
+
+	CD ADL <Y oprimir ENTER>
+ 	y luego tipearía adl <y oprimiría ENTER>
+
+
+
+===============================================================================
+4  Acerca de la ayuda
+===============================================================================
+	
+	Una vez instalado el programa, podrá leer todos los temas de
+	ayuda. Para esto presione <F1>, luego de comenzar a  usar el
+	ADL.
+	Aparecerá entonces, el índice  de temas, que se  también  se
+	detalla a continuación:
+
+	∙ Introducción al Alquindex DeLuxe
+	∙ Como usar apropiadamente esta ayuda
+	∙ Almacenando, borrando y modificando datos en ADL
+	∙ Imprimiendo los recibos mensuales
+	∙ Listando los datos amlacenados en el Alquindex
+	∙ Haciendo un resguardo de la información almacenada
+	∙ Saliendo correctamente de ADL
+	∙ Posibles problemas y soluciones
+	∙ Requerimientos y limitaciones de ADL
+
+	Es de importancia resaltar que los temas deben ser leídos  en
+	su respectivo orden para una mejor comprensión de los mismos.
+
+
+===============================================================================
+5  Requerimientos básicos
+===============================================================================
+	
+	- Disco rígido
+	- Una disquetera, ya sea A: o B:
+	- Monitor Hercules o Color
+	- PC XT o AT
+	- DOS 3.0
+
+	Si usted posee una configuración inferior a esta, cosa muy poco
+	probable, pruebe Alquindex DeLuxe de todas maneras.
+
+
+===============================================================================
+6  Problemas al arrancar Alquindex DeLuxe
+===============================================================================
+ 
+	∙ Pareciera que el programa entra, pero sin tocar nada, se va.
+	- ¿ Está dañado el archivo ADL.CFG por alguna razón ?
+	- ¿ Salió incorrectamente del programa alguna  vez, y  después
+	    ya no volvió a entrar más ?
+	 Si tiene los disquettes  originales, instale ADL  nuevamente.
+	  Y si tenía una  copia de seguridad de los contratos cargados,
+	  use 'Subir de  Diquette'  al  entrar  nuevamente al programa.
+
+	∙ Quiero entrar y me dice: 'Not enough memory', o algo parecido
+	  de que no hay suficiente memoria.
+	- ¿ Está usando un administrador de archivos que pudiese ocupar
+	    memoria de gusto ?
+	- ¿ Hay muchos programas residentes en memoria ?
+	 Salga de todo programa que esté usando en  ese momento, y re_
+	  mueva todos los TSR (Programas residentes) posibles.
+
+
+===============================================================================
+7  Fin de archivo
+===============================================================================
+
+	De esta forma, lo dejo para que comience a usar Alquindex DeLuxe,
+	y le deseo lo mejor con él.
+	
+	11/03/95  -  23:38
+	Sábado 11 de marzo de 1995   23:38 hs
+	
+
+			Mariano Nicolás Birnios
+			MNB Sistemas
+
+			
+				---- FIN LEAME.TXT ----

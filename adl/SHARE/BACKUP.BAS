@@ -1,0 +1,83 @@
+DECLARE SUB Porcent (Palabra$, PorcA%, PorcT%)
+DECLARE SUB CLRALT ()
+DECLARE SUB Estrellas ()
+DECLARE SUB Recuadro (Col1%, Col2%, Row1%, Row2%, Letra%, Fondo%, Modo%)
+DECLARE SUB Accion (Ac$)
+DECLARE SUB Rapida (Tex$)
+DEFINT A-Z
+
+TYPE Mnu
+MaxIt AS INTEGER
+Col1 AS INTEGER
+Col2 AS INTEGER
+END TYPE
+
+TYPE desple
+MaxIt AS INTEGER
+MaxCol AS INTEGER
+END TYPE
+
+'Recibos
+   DIM SHARED Det(5) AS STRING, Debe(5) AS STRING, Haber(5) AS STRING
+   DIM SHARED Saldo(5) AS STRING, Nota(5) AS STRING, Fechas(3) AS STRING, Pagos(6) AS STRING
+   DIM Entrega(6) AS STRING
+   COMMON SHARED Det   AS STRING, Debe   AS STRING, Haber   AS STRING
+   COMMON SHARED Saldo   AS STRING, Nota   AS STRING, Fechas   AS STRING
+   COMMON SHARED Entrega   AS STRING, FVence$, FPago$, DAnt, Pagos   AS STRING
+
+'Generales
+
+   DIM SHARED Menu(10) AS Mnu, Item(10, 10) AS STRING, Sens(10, 10) AS STRING
+   DIM SHARED Dato(40) AS STRING, DesIt(7, 8) AS STRING
+   DIM SHARED Des(7, 7) AS desple, Partes$(32)
+   COMMON SHARED Des   AS desple, DesIt   AS STRING, Menu   AS Mnu, Item   AS STRING, Sens   AS STRING, Dato   AS STRING, Partes$
+   COMMON SHARED Mnu, MenuEst, MenuIt, MenuAlt, SubAct, SubMIt, Pulso, MenuTipo, Moneda$, HuboError
+
+RANDOMIZE TIMER
+
+'Alquindex DeLuxe por Mariano Nicolás Birnios
+
+CONST CONTRATOS = 1, RECIBOS = 2, LISTADOS = 3, OPCION = 4, BACKUPS = 5, Salir = 6, AYUDA = 7
+CONST SI = -1, NO = 0, EXPLODE = 3
+CONST UP = 1, DN = 2, ESC = 3
+CONST LPT = 1, TXT = 2
+CONST PRINC = 0
+
+CONST APEPROP = 1, NOMPROP = 2, DIRPROP = 3, TELPROP = 4, CODPROP = 5, COMISION = 6, LOCPROP = 7, CARPETA = 8
+CONST APEINQ = 9, NOMINQ = 10, DIRINQ = 11, TELINQ = 12, CODINQ = 13, LOCINQ = 14, DIRTRABINQ = 15, TELTRABINQ = 16, HORTRABINQ = 17
+CONST APEGAR1 = 18, NOMGAR1 = 19, DIRGAR1 = 20, TELGAR1 = 21, CODGAR1 = 22, LOCGAR1 = 23, DIRPROPGAR1 = 24, LOCPROPGAR1 = 25
+CONST APEGAR2 = 26, NOMGAR2 = 27, DIRGAR2 = 28, TELGAR2 = 29, CODGAR2 = 30, LOCGAR2 = 31, DIRPROPGAR2 = 32, LOCPROPGAR2 = 33
+CONST INICIO = 34, Fin = 35, CANTIDAD = 36, DOLPES = 37
+
+
+SUB Porcent (Palabra$, PorcA, PorcT)
+
+PorcT = FIX(PorcT)
+PorcA = FIX(PorcA)
+
+COLOR 4, 7
+LOCATE 10, 36: PRINT PorcT
+LOCATE 14, 51: PRINT PorcA
+
+'Porcentaje Total
+ArribaT = PorcT / 2
+AbajoT = PorcT / 2
+
+'Porcentaje Actual
+ArribaA = PorcA / 2
+AbajoA = PorcA / 2
+
+'11,16 = 1
+'12,16 = 1 y 1/2
+'15,16 - 16,16
+'10,36 = Porcentaje Total
+'14,51 = Porcentaje Actual
+
+COLOR 1, 1
+LOCATE 11, 16: PRINT STRING$(ArribaT, "█")
+LOCATE 12, 16: PRINT STRING$(AbajoT, "█")
+
+LOCATE 15, 16: PRINT STRING$(ArribaA, "█")
+LOCATE 16, 16: PRINT STRING$(AbajoA, "█")
+COLOR 8, 7
+END SUB

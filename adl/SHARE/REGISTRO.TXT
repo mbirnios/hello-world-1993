@@ -1,0 +1,94 @@
+·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·
+═════════════════════ Æ L Q U I ∩ D ε X   D ε L U X ε ═════════════════════════
+·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·∙·
+Version 1.0
+
+
+    Temario 
+	
+   - Introducción
+   - Limitaciones con respecto a la versión Registrada
+   - Como Registrarse
+   - Fin de archivo
+
+
+===============================================================================
+1  Introducción
+===============================================================================
+
+    Esta es versión SHAREWARE. Por lo tanto, como es una versión  para que  el
+    usuario evalue el programa y luego decida, no tiene algunas funciones  es_
+    peciales, que la versión registrada si posee. De todas maneras, el progra_
+    funciona perfectamente, y las cosas que no están en esta versión no  difi_
+    cultan el uso del  programa en sí. En una  palabra, a  esta  versión no le
+    faltan cosas, sino que la versión registrada tiene más funciones.         
+
+===============================================================================
+2  Limitaciones con respecto a la versión Registrada
+===============================================================================
+    
+    ∙ Sistema de backup ∙ Es practicamente indispensable para la  seguridad de
+      los datos, pero no para el uso del programa. PERO, que pasaría si un vi_
+      rus (Cada vez hay más), atacara su computadora y los datos se perdieran,
+      tendría que ingresarlos TODOS  nuevamente. A MENOS, que haya  hecho  una
+      copia de ellos con este sistema de Backup.                              
+      Por muchas razones más, es una buena opción  tener un  resguardo de  los
+      datos, en otro medio que no sea su disco rígido, como ser un disquette. 
+									      
+    ∙ Menús descolgables ∙ Una de las mejores opciones para el  fácil uso  del
+      programa. Ya que tiene rápido acceso, y todos los  ítems  tienen 'Teclas
+      Sensibles'. Por ejemplo, para un rapidísimo  acceso a 'Altas Contratos',
+      basta con apretar simultaneamente las teclas CTRL + A.                  
+									      
+    ∙ Teclas sensible ∙ Como se explica anteriormente, esta opción  viene  in_
+      cluida con los menús descogables, y es de gran utilidad.                
+									          ∙ Calidad de Recibos ∙ Para que un recibo pueda salir  impreso con más ca_"
+      lidad, o menos si lo desea. Esta opción puede acelerar  mucho su  traba_
+      jo, ya que un recibo de menor calidad, acelera  muchísimo  la  impresión
+      del mismo.                                                              
+									      
+     ∙ Listados Comisiones ∙ Muchas veces, es necesario ver un  listado de las
+       comisiones cobradas, para tener un mejor  control de los  ingresos. Por
+       eso esta opción es de gran ayuda, ya  que  detalla  Mes/Año,  Contrato,
+       Cantidad Cobrada, etc.                                                 
+									      
+     ∙ Listados Contratos a Vencer ∙ Esta opción, muestra  un  listado de  los
+       contratos que vencen entre las fechas que usted  ingresó. Por  ejemplo,
+       saber los contratos que vencen entre el 11/01/95 y el 11/01/97.        
+									      
+     ∙ Detalles en los Listados ∙ Con esto, usted podrá apretar  <ε∩TεR> sobre
+       uno de los datos del listado, y aparecerá un recuadro con muchos  deta_
+       lles más sobre esa Persona/Dato. Una opción para facilitar la  búsqueda
+       de datos menos comunes.                                                
+									      
+    Por todo esto, conviene como se habrá dado cuenta la versión registrada.  
+    Y recuerde también que el SHAREWARE es una cuestión de ética, o sea que si
+    usted decide seguir usando el  programa  después de 30 días, deberá  pagar
+    SOLO 45 Pesos, y tendrá todos los beneficios anteriores.                  
+									      
+    Sólo PIENSELO.                                                            
+        
+
+===============================================================================
+3  Como registrarse
+===============================================================================
+
+    Corra desde el cursor del DOS el archivo REGISTRO.EXE, si tiene impresora
+    para ya imprimir la solicitud. Sino copie los datos que apareceran  en la
+    pantalla, cuando ejecute REGISTRO.EXE, y envíe la solicitud a:
+
+				
+
+===============================================================================
+4  Fin de archivo   
+===============================================================================
+    
+    De esta forma, lo dejo para que se registre lo antes posible, para  
+    disfrutar de todo el potencial de Alquindex DeLuxe.       
+   
+	 1/03/95  -  23:38,   Sábado 11 de marzo de 1995, 23:38 hs
+	
+	 Mariano Nicolás Birnios			
+         MNB Sistemas
+			
+	    ---- FIN LEAME.TXT ----

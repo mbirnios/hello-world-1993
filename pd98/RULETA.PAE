@@ -1,0 +1,56 @@
+[PROJECT]
+* Created by Personal AVI Editor v1.X *
+
+MAKE VIDEO
+SIZE 104x104
+COLORDEPTH 8
+FRAMERATE 15 fps
+COMPRESSOR cvid
+QUALITY 75
+DATA RATE 150
+OPTIMIZE CD-ROM
+
+MAKE AUDIO
+SAMPLERATE 11025 Hz
+
+ADDFILE c:\lenguaje\vb5\mnb\graficos\gira1.bmp
+ADDFILE c:\lenguaje\vb5\mnb\graficos\gira2.bmp
+ADDFILE c:\lenguaje\vb5\mnb\graficos\gira3.bmp
+ADDFILE c:\lenguaje\vb5\mnb\graficos\gira4.bmp
+ADDFILE c:\lenguaje\vb5\mnb\graficos\gira5.bmp
+ADDFILE c:\lenguaje\vb5\mnb\graficos\gira6.bmp
+ADDFILE c:\lenguaje\vb5\mnb\graficos\mnb.wav
+[VIDEO 0]
+USEFILEEX 00:00:00:00 0 1 c:\lenguaje\vb5\mnb\graficos\gira1.bmp
+USEFILEEX 00:00:00:01 0 1 c:\lenguaje\vb5\mnb\graficos\gira2.bmp
+USEFILEEX 00:00:00:02 0 1 c:\lenguaje\vb5\mnb\graficos\gira3.bmp
+USEFILEEX 00:00:00:03 0 1 c:\lenguaje\vb5\mnb\graficos\gira4.bmp
+USEFILEEX 00:00:00:04 0 1 c:\lenguaje\vb5\mnb\graficos\gira5.bmp
+USEFILEEX 00:00:00:05 0 1 c:\lenguaje\vb5\mnb\graficos\gira6.bmp
+USEFILEEX 00:00:00:06 0 1 c:\lenguaje\vb5\mnb\graficos\gira4.bmp
+USEFILEEX 00:00:00:07 0 1 c:\lenguaje\vb5\mnb\graficos\gira5.bmp
+USEFILEEX 00:00:00:08 0 1 c:\lenguaje\vb5\mnb\graficos\gira6.bmp
+USEFILEEX 00:00:00:09 0 1 c:\lenguaje\vb5\mnb\graficos\gira4.bmp
+USEFILEEX 00:00:00:10 0 1 c:\lenguaje\vb5\mnb\graficos\gira5.bmp
+USEFILEEX 00:00:00:11 0 1 c:\lenguaje\vb5\mnb\graficos\gira6.bmp
+USEFILEEX 00:00:00:12 0 1 c:\lenguaje\vb5\mnb\graficos\gira4.bmp
+USEFILEEX 00:00:00:13 0 1 c:\lenguaje\vb5\mnb\graficos\gira5.bmp
+USEFILEEX 00:00:00:14 0 1 c:\lenguaje\vb5\mnb\graficos\gira6.bmp
+USEFILEEX 00:00:01:00 0 1 c:\lenguaje\vb5\mnb\graficos\gira4.bmp
+USEFILEEX 00:00:01:01 0 1 c:\lenguaje\vb5\mnb\graficos\gira5.bmp
+USEFILEEX 00:00:01:02 0 1 c:\lenguaje\vb5\mnb\graficos\gira6.bmp
+USEFILEEX 00:00:01:03 0 1 c:\lenguaje\vb5\mnb\graficos\gira1.bmp
+USEFILEEX 00:00:01:04 0 1 c:\lenguaje\vb5\mnb\graficos\gira2.bmp
+USEFILEEX 00:00:01:05 0 1 c:\lenguaje\vb5\mnb\graficos\gira3.bmp
+[AUDIO 0]
+USEFILEEX 00:00:00:00 0 13965 c:\lenguaje\vb5\mnb\graficos\mnb.wav
+
+[OPTIONS]
+INSERT AT_END
+STILL DURATION 100
+
+CONSTRUCTWIN 0 0 460 0
+PROJECTWIN 0 130 300 205
+INFOWIN 312 210 250 264
+PLUGWIN 460 0 180 210
+

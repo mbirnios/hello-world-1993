@@ -1,0 +1,5 @@
+NOTA IMPORTANTE: El programa necesita los RUN-TIMEs del Visual Basic 5 para
+funcionar. Si instala el programa y luego este no se ejecuta correctamente,
+y devuelve un mensaje de error, es probable que esta sea la causa.
+Puede conseguir los RUN-TIMEs en la pagina de Microsoft, o de otras aplica-
+ciones que tambien lo usen.

@@ -1,0 +1,34 @@
+Fixture Esperanza 98
+
+Bal - Mar Software
+
+Baltazar y Mariano Birnios
+
+1998
+
+
+IDEA:            Jorge Nicolás Birnios
+
+PRODUCCION:      Mariano y Baltazar Birnios
+
+AGRADECIMIENTOS: Matías Acerbi
+                 Fernando Cevallos
+                 Alejandro Cano
+
+
+Los autores no se hacen responsables bajo ningún punto de vista de los errores en la información de los partidos, errores en el funcionamiento del programa, o cualquier otro tipo de inconveniente que este pudiese causar.
+De todas formas, esto no debería pasar ya que el programa esta hecho para su satisfacción, y ha sido verificado numerosas veces para detectar posibles errores. :-)
+
+
+Requerimientos técnicos :
+
+PC AT 486 (Pentium recomendado)
+Monitor VGA
+8 MB de memoria RAM (16 recomendado)
+Windows 98 imprescindible
+
+
+Ante cualquier error que encuentre en el programa, duda, sugerencia, critica, elogio o lo que fuese, no dude en mandar un e-mail o carta (preferentemente el primero), que será contestado.
+
+
+Que lo disfrute ! !

@@ -1,0 +1,70 @@
+                            Manual De Instrucciones
+
+Acerca de MASTER Black Jack 1.0:
+MNB Sistemas - Mariano Nicolas Birnios
+Tel.: 942 - 5779
+
+Relas generales del Black Jack 21:
+
+El juegos consiste en formar el mayor número posible sin
+pasarse de 21, pudiendo llegar a éste.
+
+Del 2 al 10 las cartas tienen su valor absoluto.
+El 'As'(A) vale opcionalmente 1 u 11.
+Las Figuras valen en todos los casos 10.
+
+El Total suma mediante los valores de las cartas,
+las cuales se piden presionando ENTER.
+Para palntarse se utiliza la BARRA ESPACIADORA.
+Cuando UD se planta la computadora empieza a pedir
+sus cartas hasta que se planta y se miden los totales.
+
+Usted puede optar acrerca de:
+
+ Asegura
+
+Cuando la computadora recibe un AS al detapado,
+le da la opción de asegurar parte del dinero apostado
+(hasta la mitad), dado que si tiene una figura oculta
+es Black Jack automáticamente. Para esto se usa la tecla
+de Funcion 1 (F1) cuando se le da la posibilidad.
+Esta opción de asegurar, como todas, nunca es obligatoria.
+
+Si usted suma con sus 2 cartas inicialses 21, o sea
+una figura y un 'As', gana la mano automáticamente.
+
+ Duplica
+
+Esta opción se da cuando la suma de sus cartas es 11.
+Si la usa, se  doblará la apuesta, pero usted sólo
+recibira una carta más.
+
+ Se Abre
+
+Esta opción se da cuando sus 2 cartas iniciales son iguales
+de número (JJ,KK,33,etc). Si se usda se duplica la mano y la
+apuesta, es decir que recibira una carta más para cada carta
+y que estará jugando 2 manos por separado.
+
+En el cuadrado inferior derecho de la pantalla aparecera
+el valor de la mano inactiva. Si aparce '-' quiere decir que
+la mano quebró (mayor de 21).
+Si UD gana las dos manos estará ganando el doble del pozo
+inicial (el previamente apostado), si gana una, obtendra el
+pozo original. Esto quiere decir que para cada mano hay
+un pozo diferente.
+
+En ganeral:
+
+ El mínimo de la apuesta es 10
+ Quedaran archivados en el TOP 3 aquellos que pasando los
+  100.000 dólares hagan mejor 'Score' que los ya
+  archivados.
+ Con ESC se comienza nuevamente el partido.
+ Con la oción graba esta configuración, tal cual lo dice,
+  la configuracion seleccionada quedara permanente hasta que
+  se introdusca una nueva con Nueva Configuración.
+ En el TOP 3 quedaran archivados con el nombre escrito en
+  la entrada.        
+                   MNB Sistemas 
+                                    19 / 10 / 93

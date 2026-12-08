@@ -1,6 +1,6 @@
 # MS-DOS programs, 1993–1997
 
-Thirteen programs written for MS-DOS in Buenos Aires, Argentina, between 1993 and 1997, in Microsoft QuickBASIC and Borland Turbo Pascal. They are credited on their own screens to Mariano Nicolás Birnios ("MNB Sistemas"), or to Mariano and Baltazar Benito Birnios together ("Bal-Mar Software"). The interfaces are in Spanish.
+Thirteen programs written for MS-DOS in Buenos Aires, Argentina, between 1993 and 1997, in Microsoft QuickBASIC and Borland Turbo Pascal.
 
 This repository is an archive of the source code. Each folder holds one program with its own README: what it does, how to use it, how it is built, and screenshots recorded from the original executable running in [DOSBox-X](https://dosbox-x.com/).
 

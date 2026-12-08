@@ -1,8 +1,8 @@
-# MS-DOS programs, 1993–1997
+# Hello, world: programs from 1993 to 1998
 
-Thirteen programs written for MS-DOS in Buenos Aires, Argentina, between 1993 and 1997, in Microsoft QuickBASIC and Borland Turbo Pascal.
+Sixteen programs written in Buenos Aires, Argentina, between 1993 and 1998: fourteen for MS-DOS in Microsoft QuickBASIC and Borland Turbo Pascal (one with a memory-resident part in assembler), and two for Windows 95 in Visual Basic 5.
 
-This repository is an archive of the source code. Each folder holds one program with its own README: what it does, how to use it, how it is built, and screenshots recorded from the original executable running in [DOSBox-X](https://dosbox-x.com/).
+This repository is an archive of the source code. Each folder holds one program with its own README: what it does, how to use it, how it is built, and screenshots recorded from the program running today: the DOS programs in [DOSBox-X](https://dosbox-x.com/), the Windows ones directly on Windows 11.
 
 | Year | Program | Kind | Language |
 |---|---|---|---|
@@ -17,8 +17,11 @@ This repository is an archive of the source code. Each folder holds one program 
 | 1995 | [Alquindex DeLuxe 1.0](adl/) | Business | QuickBASIC |
 | 1995 | [Easy·File](easyfile/) | Utility | Turbo Pascal |
 | 1996 | [Super Reset](sr/) | Utility | Turbo Pascal |
+| 1996 | [PUL$O$](pulsos/) | Utility | Turbo Pascal + assembler |
 | 1997 | [Agen·Desk](agendesk/) | Utility | Turbo Pascal |
 | 1997 | [Consultex](consultx/) | Utility | Turbo Pascal |
+| 1998 | [Fixture Esperanza 98](fixture/) | Sports | Visual Basic 5 |
+| 1998 | [Plata Dulce 98'](pd98/) | Simulation | Visual Basic 5 |
 
 ## 1993
 
@@ -94,6 +97,12 @@ A boot-configuration manager: keeps up to 14 named CONFIG.SYS + AUTOEXEC.BAT pai
 
 <a href="sr/"><img src="sr/screenshots/sr.gif" width="480" alt="Super Reset running in DOSBox-X"></a>
 
+### [PUL$O$](pulsos/)
+
+A tracker for what modem calls cost when local calls were billed in metered pulses: a memory-resident program in assembler meant to log when the modem connects and hangs up, and a Turbo Pascal front end that lists the calls with their duration and cost. An unfinished work in progress; the screenshots come from a 2026 rebuild of the source.
+
+<a href="pulsos/"><img src="pulsos/screenshots/pulsos.gif" width="480" alt="PUL$O$ running in DOSBox-X"></a>
+
 ## 1997
 
 ### [Agen·Desk](agendesk/)
@@ -108,10 +117,26 @@ A medical appointment book: upcoming appointments, past visits by speciality, an
 
 <a href="consultx/"><img src="consultx/screenshots/consultx.gif" width="480" alt="Consultex running in DOSBox-X"></a>
 
+## 1998
+
+### [Fixture Esperanza 98](fixture/)
+
+A companion for the France 98 World Cup: the full match schedule, result entry, group tables and knock-out pairings worked out by the program, team statistics and the ten stadiums.
+
+<a href="fixture/"><img src="fixture/screenshots/fixture.gif" width="480" alt="Fixture Esperanza 98 running on Windows"></a>
+
+### [Plata Dulce 98'](pd98/)
+
+A roulette workbench: lay out any combination of bets on a casino table and see at once how many numbers win or lose, spin the wheel, and try out a doubling strategy.
+
+<a href="pd98/"><img src="pd98/screenshots/pd98.gif" width="480" alt="Plata Dulce 98' running on Windows"></a>
+
 ## About the files
 
 - **Source only.** No executables are included. The programs' data files are not included either, apart from a few placeholders.
 - **QuickBASIC sources were converted to text.** Most `.BAS` files had been saved in QuickBASIC's binary format, which is unreadable outside the editor. They were converted to plain text with the QB45BIN converter from [QB64 Phoenix Edition](https://www.qb64phoenix.com/). A few converter glitches were corrected by hand; the affected READMEs say where.
 - **Text encoding.** DOS text was re-encoded from code page 437 to UTF-8 so accents and box-drawing characters display correctly here. To load a file in the original tools, convert it back to code page 437.
+- **Visual Basic projects** keep their `.frx` files, the binary halves of the forms that hold the embedded pictures. Much of the artwork in the two 1998 programs (logos, mascot, photographs, clip-art) was not made by the authors.
+- **PUL$O$ has no surviving executable.** It was rebuilt in 2026 with Free Pascal's MS-DOS cross-compiler; its README gives the exact command and the three small edits the build needed.
 - **Turbo Pascal `.OBJ` files** are screen images and data linked into the programs with `{$L}`; they are needed to build and are kept for that reason.
 - **Screenshots** show sample data typed for the recording. Each README states which parts of the program were actually run and which are described from the source only.

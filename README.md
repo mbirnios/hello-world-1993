@@ -6,8 +6,8 @@ This repository is an archive of the source code. Each folder holds one program 
 
 | Year | Program | Kind | Language |
 |---|---|---|---|
-| 1993 | [14 Pit Stop Traga Monedas](14pit/) | Game | QuickBASIC |
 | 1993 | [MASTER Black Jack 1.0](mbj/) | Game | QuickBASIC |
+| 1993 | [14 Pit Stop Traga Monedas](14pit/) | Game | QuickBASIC |
 | 1993 | [MeMo Plus Eagle Test](mpet/) | Game | QuickBASIC |
 | 1994 | [Agindex](agindex/) | Utility | QuickBASIC |
 | 1994 | [MNB Alquileres](alquiler/) | Business | QuickBASIC |
@@ -25,17 +25,17 @@ This repository is an archive of the source code. Each folder holds one program 
 
 ## 1993
 
-### [14 Pit Stop Traga Monedas](14pit/)
-
-A slot machine: bet, pull the lever with the space bar, and try to turn 10,000 into 1,000,000.
-
-<a href="14pit/"><img src="14pit/screenshots/14pit.gif" width="480" alt="14 Pit Stop Traga Monedas running in DOSBox-X"></a>
-
 ### [MASTER Black Jack 1.0](mbj/)
 
 Text-mode blackjack against the computer, with a Top 3 table for anyone who reaches 100,000.
 
 <a href="mbj/"><img src="mbj/screenshots/mbj.gif" width="480" alt="MASTER Black Jack 1.0 running in DOSBox-X"></a>
+
+### [14 Pit Stop Traga Monedas](14pit/)
+
+A slot machine: bet, pull the lever with the space bar, and try to turn 10,000 into 1,000,000.
+
+<a href="14pit/"><img src="14pit/screenshots/14pit.gif" width="480" alt="14 Pit Stop Traga Monedas running in DOSBox-X"></a>
 
 ### [MeMo Plus Eagle Test](mpet/)
 
